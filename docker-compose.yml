@@ -1,6 +1,6 @@
 services:
   vllm:
-    image: openai-vllm:latest
+    image: vllm/vllm-openai:latest
     container_name: glm-ocr-vllm
     runtime: nvidia
     environment:
